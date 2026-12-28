@@ -262,7 +262,7 @@ class UserPreferences @Inject constructor(
      * True if the browser should send a do not track (DNT) header with every GET request, false
      * otherwise.
      */
-    var doNotTrackEnabled by preferences.booleanPreference(DO_NOT_TRACK, false)
+    var doNotTrackEnabled by preferences.booleanPreference(DO_NOT_TRACK, true)
 
     /**
      * True if the browser should save form data, false otherwise.
@@ -362,10 +362,10 @@ class UserPreferences @Inject constructor(
     var showShortcuts by preferences.booleanPreference(SHOW_SHORTCUTS, true)
 
     // Homepage shortcuts
-    var link1 by preferences.stringPreference(LINK1, "https://github.com")
+    var link1 by preferences.stringPreference(LINK1, "https://YouTube.com")
     var link2 by preferences.stringPreference(LINK2, "https://google.com")
-    var link3 by preferences.stringPreference(LINK3, "https://youtube.com")
-    var link4 by preferences.stringPreference(LINK4, "https://speedtest.cookiejarapps.com")
+    var link3 by preferences.stringPreference(LINK3, "https://Instagram.com")
+    var link4 by preferences.stringPreference(LINK4, "https://Facebook.com")
 
     // API endpoints
     var translationEndpoint by preferences.stringPreference(TRANSLATION_ENDPOINT, "https://smartcookieweb.com/translate/")
