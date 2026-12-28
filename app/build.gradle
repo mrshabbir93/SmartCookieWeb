@@ -66,7 +66,7 @@ android {
         stable {
             dimension "capabilities"
             applicationId "com.mrshabbir93.safex"
-            resValue "string", "app_name", "Safe X  
+            resValue "string", "app_name", "Safe X"  
         }
         beta {
             dimension 'capabilities'
