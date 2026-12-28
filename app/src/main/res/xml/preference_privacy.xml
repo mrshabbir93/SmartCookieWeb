@@ -36,7 +36,7 @@
             android:title="@string/webrtc_support"
             android:summary="@string/webrtc_description"/>
         <SwitchPreference
-            android:defaultValue="false"
+            android:defaultValue="true"
             android:key="start_incognito"
             android:singleLineTitle="false"
             android:title="@string/start_incognito"/>
@@ -44,7 +44,7 @@
     <PreferenceCategory android:title="@string/security_set">
     </PreferenceCategory>
         <SwitchPreference
-            android:defaultValue="false"
+            android:defaultValue="true"
             android:key="prefer_https"
             android:singleLineTitle="false"
             android:summary="@string/preferhttpsdesc"
@@ -61,27 +61,27 @@
             android:key="block_malicious_sites"
             android:title="@string/block_malware"/>
         <SwitchPreference
-            android:defaultValue="false"
+            android:defaultValue="true"
             android:key="clear_cache_exit"
             android:singleLineTitle="false"
             android:title="@string/cache"/>
         <SwitchPreference
-            android:defaultValue="false"
+            android:defaultValue="true"
             android:key="clear_history_exit"
             android:singleLineTitle="false"
             android:title="@string/clear_history_exit"/>
         <SwitchPreference
-            android:defaultValue="false"
+            android:defaultValue="true"
             android:key="clear_cookies_exit"
             android:singleLineTitle="false"
             android:title="@string/clear_cookies_exit"/>
         <SwitchPreference
-            android:defaultValue="false"
+            android:defaultValue="true"
             android:key="clear_webstorage_exit"
             android:singleLineTitle="false"
             android:title="@string/clear_web_storage_exit"/>
         <SwitchPreference
-            android:defaultValue="true"
+            android:defaultValue="false"
             android:key="only_clear"
             android:singleLineTitle="false"
             android:title="@string/only_clear"
