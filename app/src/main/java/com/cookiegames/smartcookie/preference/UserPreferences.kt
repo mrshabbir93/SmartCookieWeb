@@ -41,7 +41,7 @@ class UserPreferences @Inject constructor(
     /**
      * True if Web RTC is enabled in the browser, false otherwise.
      */
-    var webRtcEnabled by preferences.booleanPreference(WEB_RTC, true)
+    var webRtcEnabled by preferences.booleanPreference(WEB_RTC, false)
 
     var blockMalwareEnabled by preferences.booleanPreference(BLOCK_MALWARE, true)
 
@@ -58,7 +58,7 @@ class UserPreferences @Inject constructor(
 
     var cookieBlockEnabled by preferences.booleanPreference(COOKIE_BLOCK, false)
 
-    var preferHTTPSenabled by preferences.booleanPreference(PREFER_HTTPS, false)
+    var preferHTTPSenabled by preferences.booleanPreference(PREFER_HTTPS, true)
 
     var forceHTTPSenabled by preferences.booleanPreference(FORCE_HTTPS, false)
 
@@ -70,7 +70,7 @@ class UserPreferences @Inject constructor(
     /**
      * True if the browser should clear the browser cache when the app is exited, false otherwise.
      */
-    var clearCacheExit by preferences.booleanPreference(CLEAR_CACHE_EXIT, false)
+    var clearCacheExit by preferences.booleanPreference(CLEAR_CACHE_EXIT, true)
 
     /**
      * True if the browser should allow websites to store and access cookies, false otherwise.
@@ -133,12 +133,12 @@ class UserPreferences @Inject constructor(
      * True if the app should remember which browser tabs were open and restore them if the browser
      * is automatically closed by the system.
      */
-    var restoreLostTabsEnabled by preferences.booleanPreference(RESTORE_LOST_TABS, true)
+    var restoreLostTabsEnabled by preferences.booleanPreference(RESTORE_LOST_TABS, false)
 
     /**
      * True if the browser should save form input, false otherwise.
      */
-    var savePasswordsEnabled by preferences.booleanPreference(SAVE_PASSWORDS, true)
+    var savePasswordsEnabled by preferences.booleanPreference(SAVE_PASSWORDS, false)
 
     /**
      * The index of the chosen search engine.
@@ -189,12 +189,12 @@ class UserPreferences @Inject constructor(
     /**
      * True if the browser should clear the navigation history on app exit, false otherwise.
      */
-    var clearHistoryExitEnabled by preferences.booleanPreference(CLEAR_HISTORY_EXIT, false)
+    var clearHistoryExitEnabled by preferences.booleanPreference(CLEAR_HISTORY_EXIT, true)
 
     /**
      * True if the browser should clear the browser cookies on app exit, false otherwise.
      */
-    var clearCookiesExitEnabled by preferences.booleanPreference(CLEAR_COOKIES_EXIT, false)
+    var clearCookiesExitEnabled by preferences.booleanPreference(CLEAR_COOKIES_EXIT, true)
 
     /**
      * The index of the rendering mode that should be used by the browser.
@@ -233,7 +233,7 @@ class UserPreferences @Inject constructor(
 
     var bottomBar by preferences.booleanPreference(BOTTOM_BAR, false)
 
-    var incognito by preferences.booleanPreference(ALWAYS_INCOGNITO, false)
+    var incognito by preferences.booleanPreference(ALWAYS_INCOGNITO, true)
 
 
     var forceZoom by preferences.booleanPreference(FORCE_ZOOM, false)
@@ -347,7 +347,7 @@ class UserPreferences @Inject constructor(
     var blockIntent by preferences.booleanPreference(INTENT, true)
 
     // Only clear history, etc on force close when respective options are on
-    var onlyForceClose by preferences.booleanPreference(FORCE, true)
+    var onlyForceClose by preferences.booleanPreference(FORCE, false)
 
     // Max lines of text in drawer
     var drawerLines by preferences.enumPreference(DRAWER_LINES, DrawerLineChoice.THREE)
