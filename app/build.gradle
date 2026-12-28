@@ -60,8 +60,9 @@ android {
     productFlavors {
         scMain {
             dimension "capabilities"
-            applicationId "com.cookiegames.smartcookie"
-            resValue "string", "app_name", "SmartCookieWeb"
+            applicationId "com.mrshabbir93.safex"
+            resValue "string", "app_name", "Safe X""
+            
         }
         stable {
             dimension "capabilities"
@@ -70,8 +71,9 @@ android {
         }
         beta {
             dimension 'capabilities'
-            applicationId 'com.cookiejarapps.smartcookiebeta'
-            resValue "string", "app_name", "SmartCookieWeb beta"
+            applicationId "com.mrshabbir93.safex"
+            resValue "string", "app_name", "Safe X"
+            
             versionCode 16
             versionName "17.0-beta4"
         }
